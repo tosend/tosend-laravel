@@ -1,6 +1,6 @@
 {
     "name": "tosend/tosend-laravel",
-    "description": "Official Laravel SDK for the ToSend email API",
+    "description": "Official Laravel SDK for toSend, a transactional email service with a REST API and SMTP relay",
     "type": "library",
     "license": "MIT",
     "keywords": ["email", "api", "tosend", "laravel", "transactional", "mail"],
